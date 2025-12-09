@@ -1,0 +1,2 @@
+# easy_games.com
+HELLO WELCOME TO THE FIRST DAY ON THIS SITE
